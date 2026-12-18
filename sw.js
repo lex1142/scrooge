@@ -1,5 +1,5 @@
 // Офлайн-работа: оболочка приложения кэшируется при установке, запросы к API идут в сеть.
-const VERSION = "1.1.0";
+const VERSION = "1.2.0";
 const CACHE = "scrooge-" + VERSION;
 const SHELL = ["./", "index.html", "app.js?v=" + VERSION, "app.css?v=" + VERSION, "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
